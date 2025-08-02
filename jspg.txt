@@ -1,0 +1,31 @@
+<html>
+<head>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="js">
+<header>
+<div class="main">
+<dir class="logo">
+<img src="logo.jpg">
+</dir>
+<ul>
+<li class="active1">
+<a data-active="home" href="home.html">HOME</a></li>
+<li><a data-active="ht" href="htmlpg.html">HTML</a></li>
+<li><a data-active="css" href="csspg.html">CSS</a></li>
+<li><a data-active="js" href="jspg.html">JAVASCRIPT</a></li>
+<li><a data-active="about" href="about.html">ABOUT US</a></li>
+<li><a data-active="ve" href="video.html">VIDEO</a></li>
+</ul>
+</div>
+</header>
+<div class="title">
+<h1>HTML</h1>
+</div>
+<div class="title2">
+<p>Specify content of webpage</p>
+</div>
+<script type="text/javascript" src="sc1.js">
+</script>
+</body>
+</html>
